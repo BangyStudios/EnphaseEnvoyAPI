@@ -1,7 +1,7 @@
 # EnphaseEnvoyAPI
 Enphase has made it incredibly difficult for end users to access the data available to installers, this project aims to change that.
 
-*"You'll eat the bugs, you'll subscribe to the propeitary API for the solar panels that you 'own' and you'll be happy"*
+> *"You vill eat ze bugs, you vill subscribe to ze proprietary API for ze solar panels zat you 'own' and you vill be happy"*
 
 ## Features
 * Query production and consumption data from my specific model of Enphase Envoy (more will be added if requested).
@@ -20,6 +20,5 @@ Enphase has made it incredibly difficult for end users to access the data availa
 Run `pip install requests_html`
 
 ---
-*Anarchy, Agora, Action*
 
 Made with ❤️ by Bangy ☕
